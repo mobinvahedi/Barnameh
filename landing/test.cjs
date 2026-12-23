@@ -23,7 +23,17 @@ async function run(){
  await l('[data-tab="3"]').click();await frame.getByText('شروع تمرکز',{exact:true}).click()
  await frame.getByText('مکث',{exact:true}).click()
  await l('#expand').click();await frame.getByText('ادامه',{exact:true}).waitFor();await l('#expand').click()
- await l('#reset').click();await l('#reset').click();await f('.task').first().waitFor()
+ // Synchronize with the replacement srcdoc before querying the new application.
+ await l('body:not(.wide)').waitFor()
+ const reset=l('#reset')
+ await reset.focus()
+ await reset.press('Enter')
+ await page.getByText('Select Reset again to discard demo changes.',{exact:true}).waitFor()
+ await Promise.all([
+   page.waitForEvent('framenavigated',{predicate:child=>child.parentFrame()===page.mainFrame()&&child.url()==='about:srcdoc',timeout:15000}),
+   reset.press('Enter')
+ ])
+ await f('.task').first().waitFor({timeout:15000})
  assert.equal(await f('.task').count(),open)
  await l('#features').scrollIntoViewIfNeeded()
  await page.evaluate(()=>document.querySelector('#features').scrollIntoView())
