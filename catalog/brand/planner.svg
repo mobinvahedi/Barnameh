@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" role="img" aria-label="برنامه‌ریز">
+ <defs>
+  <linearGradient id="iris" x1="13" y1="0" x2="105" y2="124" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#8173ff"/><stop offset=".5" stop-color="#5848e6"/><stop offset="1" stop-color="#3624ae"/>
+  </linearGradient>
+  <linearGradient id="turn" x1="30" y1="47" x2="54" y2="81" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#fff"/><stop offset=".55" stop-color="#eceaff"/><stop offset="1" stop-color="#a59bff"/>
+  </linearGradient>
+ </defs>
+ <path fill="url(#iris)" d="M64 2C88 2 101 2 111 10Q126 21 126 48V80Q126 107 111 118C101 126 88 126 64 126S27 126 17 118Q2 107 2 80V48Q2 21 17 10C27 2 40 2 64 2Z"/>
+ <g id="letter">
+  <path fill="url(#turn)" d="M21 45Q21 42 24 42H29C40 42 45 48 45 59V62Q45 70 54 70H73L56 86H45C30 86 21 77 21 62Z"/>
+  <path fill="#fff" d="M32 83C45 87 53 73 62 60L81 33C88 23 98 21 110 24Q112 25 110 28L80 72Q71 86 55 86H45Q37 86 32 83Z"/>
+  <rect x="46" y="94" width="16" height="16" rx="4" fill="#67f3d9" transform="rotate(45 54 102)"/>
+ </g>
+</svg>

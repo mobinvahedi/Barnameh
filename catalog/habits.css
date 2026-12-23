@@ -1,0 +1,45 @@
+.habitDesk{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+.habitDesk .title{margin-bottom:0}
+.habitDesk>.k-segmented{justify-self:start}
+.habitDesk small,.habitEditor small,.habitHistory small{font-size:12px;color:var(--muted)}
+.habitSummary,.habitItem,.habitName,.habitRun,.habitMonth,.habitDates,.habitWeek{display:flex;align-items:center;gap:14px}
+.habitSummary,.habitMonth{justify-content:space-between}
+.habitSummary{background:linear-gradient(115deg,var(--bg),var(--tint));border:1px solid var(--soft);border-radius:18px;padding:22px 26px;flex-wrap:wrap}
+.habitSummary strong{display:block;font-size:21px;margin-bottom:6px}
+.habitDates{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;width:min(100%,520px)}
+.habitDates button{display:grid;gap:7px;place-items:center;padding:11px 0;border-radius:13px}
+.habitDates button[aria-pressed=true],.habitWeek button[aria-pressed=true],.habitCalendar .hit{background:var(--solid);color:white}
+.habitDates button[aria-pressed=true] small{color:white}
+.habitItem{display:grid;grid-template-columns:minmax(0,1fr) minmax(110px,22%) 90px 168px;gap:22px;padding:16px 0;border-top:1px solid var(--line);--ink:var(--ac)}
+.habitItem:last-child{padding-bottom:0}
+.habitItem.successful{--ink:#129986}
+.habitItem .tools{justify-content:end;gap:3px}
+.habitName{padding:5px;text-align:start;gap:12px;min-width:0}
+.habitName>span,.habitAdd{display:grid;place-items:center;background:color-mix(in srgb,var(--ink) 12%,var(--bg));color:var(--ink);border-radius:12px;flex:none;width:40px;height:40px}
+.habitName>div{min-width:0}
+.habitName b,.habitName small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.habitName b{font-size:15px;margin-bottom:5px}
+.habitRun{gap:6px;font-size:12px;justify-content:center;padding:8px 0}
+.habitRun .ico{color:var(--orange)}
+.habitMeter i{display:block;background:var(--hover);height:7px;border-radius:8px;margin-top:8px}
+.habitMeter i i{background:var(--ink)}
+.habitEmpty,.habitFacts span{display:grid;place-items:center;gap:10px;text-align:center}
+.habitEmpty{padding:40px 10px}
+.habitEmpty .ico{color:var(--ac)}
+.habitWeek{gap:6px;flex-wrap:wrap}
+.habitWeek button{padding:7px 10px;border:1px solid var(--line);font-size:12px}
+.habitEditor label.calCheck{display:flex;flex-direction:row;align-items:center;gap:9px}
+.habitFacts,.habitCalendar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.habitFacts span{background:var(--sub);padding:12px 4px;font-size:12px;border-radius:12px}
+.habitFacts b{font-size:16px}
+.habitMonth{margin:18px 0 10px}
+.habitCalendar{grid-template-columns:repeat(7,minmax(0,1fr));text-align:center;margin-bottom:18px}
+.habitCalendar button{aspect-ratio:1.15;background:var(--hover)}
+.habitCalendar button:disabled:not(.off){opacity:1}
+.habitCalendar button.off{background:none;color:var(--muted)}
+.habitCalendar .some{background:var(--soft)}
+.habitCalendar button.hit{background:var(--solid);color:white}
+.habitCalendar button[aria-current=date]{outline:2px solid var(--ac);outline-offset:1px}
+@media(max-width:1110px){.habitItem{grid-template-columns:minmax(0,1fr) 168px;gap:9px}.habitItem .tools{grid-area:1/2}.habitMeter{margin-inline-start:5px}.habitRun{justify-self:end}.habitSummary{justify-content:center;text-align:center}.habitDates{width:100%}}
+@media(max-width:700px){.habitDates small{font-size:10px}.habitSummary{padding:14px 5px}.habitDesk .title{flex-wrap:wrap}}
+.habitHistoryTotal{margin:12px 0;padding:10px 12px;border-radius:10px;background:var(--tint);color:var(--ac);text-align:center}

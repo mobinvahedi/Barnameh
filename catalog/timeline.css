@@ -1,0 +1,73 @@
+/* Project rollup and timing controls */
+.projectSummary,.projectSummary>span,.projectRatio,.requires,.taskWait,.taskMarker,.timeLabel,.offscreen,.ganttFoot{display:flex;align-items:center}
+.projectSummary{gap:16px 28px;margin:0 0 25px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.projectSummary>span,.projectRatio{gap:8px}
+.projectRatio{gap:12px}
+.projectRatio strong{font-size:15px;color:var(--ac)}
+.projectRatio .meterLine{background:var(--hover);width:98px;height:6px;border-radius:8px;overflow:hidden}
+.meterLine i{height:100%;display:block;background:var(--ac);border-radius:8px}
+.warning,.waiting,.taskWait{color:var(--orange)}
+.taskMarker{color:var(--ac)}
+.taskWait,.taskMarker{gap:5px;font-weight:550;white-space:nowrap;flex-shrink:0}
+.name small:has(.taskWait,.taskMarker),.cardStatus{flex-wrap:wrap;row-gap:5px}
+.timingFields{display:grid;gap:14px;min-width:0;grid-template-columns:minmax(0,1fr)}
+.timingFields .duration input[type=number]{margin:0}
+.timingFields .switchRow{padding:0}
+.timingFields>small{margin:0}
+.requires{gap:10px;padding:8px 10px 8px 3px;border-radius:10px;background:var(--sub)}
+.requires span{overflow-wrap:anywhere}
+.requires>.iconbtn{margin-inline-start:auto}
+.requires small{margin-top:0}
+.moveDates{max-height:42vh;overflow:auto;display:grid;gap:10px}
+.moveDates>div{background:var(--sub);border-radius:12px;padding:12px 14px;overflow-wrap:anywhere}
+.moveDates small{display:block;margin-top:6px}
+.moveDates strong{color:var(--ac)}
+.moveDates.ganttMoves{max-height:min(50vh,415px);gap:8px}
+.moveDates.ganttMoves>div{padding:10px 14px}
+.timeNav{margin:0 0 14px;gap:12px;flex-wrap:wrap}
+.timeNav .tools{gap:7px;flex-wrap:wrap}
+.timeNav b{font-size:14px;min-width:158px;text-align:center}
+.timeNav select{width:auto;height:38px;font-size:13px}
+.timeNav button[aria-pressed=true]{color:var(--ac);background:var(--tint)}
+.timeScroll{--labels:222px;overflow:auto;max-height:62vh;border:1px solid var(--line);border-radius:15px;position:relative;isolation:isolate;scrollbar-width:thin;overscroll-behavior-inline:contain}
+.gantt{width:calc(var(--labels) + var(--grid));position:relative}
+.timeTop,.timeRow{display:grid;grid-template-columns:var(--labels) var(--grid)}
+.timeTop{position:sticky;top:0;z-index:5;background:var(--sub);border-bottom:1px solid var(--line)}
+.timeLabel{position:sticky;inset-inline-start:0;z-index:3;gap:10px;background:var(--bg);border-radius:0;text-align:start;padding:0 16px;min-width:0;border-inline-end:1px solid var(--line);font-size:13px}
+.timeLabel span:not(.ico){display:grid;gap:1px;min-width:0}
+.timeLabel span b,.timeLabel span small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.timeLabel small{font-size:11px;color:var(--muted)}
+.timeTop .timeLabel{background:var(--sub);justify-content:space-between;font-size:14px}
+.timeTop .timeLabel small{font-size:13px}
+.dateTrack{display:flex;height:64px}
+.dateTrack>div{width:var(--cell);flex-shrink:0;display:grid;justify-items:center;align-content:center;gap:2px;border-inline-end:1px solid var(--line)}
+.dateTrack .isToday{background:var(--tint)}
+.dateTrack .isToday b{color:white;background:var(--solid);width:27px;height:27px;border-radius:50%;display:grid;place-items:center}
+.dateTrack b{line-height:27px;font-size:14px}
+.timeBody{position:relative}
+.timeRow{height:60px;--paint:var(--ac)}
+.timeRow:not(:last-child){border-bottom:1px solid var(--line)}
+.timeRow.doneBar{--paint:light-dark(#0d8c74,#46ceac)}
+.timeRow.waitBar{--paint:var(--orange)}
+.timeRow .timeLabel .ico{color:var(--paint)}
+.timeGrid{position:absolute;inset:0 var(--labels) 0 0;pointer-events:none}
+.timeCol{height:100%;width:var(--cell);position:absolute;border-inline-end:1px solid color-mix(in srgb,var(--line) 75%,transparent)}
+.timeCol.isToday{background:color-mix(in srgb,var(--ac) 5%,transparent)}
+.connections{position:absolute;z-index:1;pointer-events:none;inset:0;fill:none;stroke:var(--muted);stroke-linecap:round;stroke-linejoin:round;stroke-width:1.55;opacity:.76}
+.connections .conflict{stroke:var(--orange);stroke-dasharray:3 3}
+.barTrack{position:relative}
+.timeBar{position:absolute;top:calc(50% - 13px);height:26px;z-index:2;display:grid;align-items:center;border:1px solid color-mix(in srgb,var(--paint) 48%,var(--bg));border-inline-start:4px solid var(--paint);border-radius:7px;background:color-mix(in srgb,var(--paint) 17%,var(--bg));color:var(--paint);cursor:grab;touch-action:none;user-select:none;transition:box-shadow .16s ease}
+.timeBar:not(.diamond):hover{background:color-mix(in srgb,var(--paint) 25%,var(--bg))}
+.timeBar span{font-size:12px;font-weight:620;padding-inline:5px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.timeBar.diamond,.timeBar.diamond:hover{border:none;background:none;place-items:center}
+.timeBar.diamond:before{content:'';width:14px;height:14px;background:var(--paint);transform:rotate(45deg);border-radius:3px}
+.timeBar.dragging{cursor:grabbing;z-index:4;box-shadow:0 0 0 4px var(--soft)}
+.timeBar .whenMoving{position:absolute;bottom:calc(100% + 4px);border-radius:7px;padding:4px 9px;background:var(--text);color:var(--bg);inset-inline-start:0}
+.doneBar .timeBar{cursor:pointer}
+.offscreen{position:absolute;top:12px;gap:3px;padding:7px;color:var(--muted);font-size:12px}
+.offscreen.before{inset-inline-start:6px}
+.offscreen.after{inset-inline-end:6px;flex-direction:row-reverse}
+.ganttFoot{justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:14px}
+.ganttFoot small{font-size:12px}
+@media(max-width:1120px){.timeScroll{--labels:182px}.timeLabel{padding-inline:10px}.projectSummary{column-gap:18px}}
+@media(max-width:650px){.timeScroll{--labels:140px}.timeLabel .ico{display:none}.timeNav b{min-width:auto}.projectRatio .meterLine{width:60px}}

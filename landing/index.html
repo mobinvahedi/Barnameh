@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barnameh · A Persian planner for Windows</title>
+<meta name="description" content="Plan tasks, projects, and focus sessions on a Jalali calendar. Barnameh is an open-source Windows application with a Persian interface and local storage.">
+<link rel="icon" href="LOGO"><style>FONT
+STYLES</style></head>
+<body>
+<a class="skip" href="#show">Skip to the interactive demo</a>
+<header><div class="wrap top">
+<a class="brand" href="#home"><img src="LOGO" width="42" height="42" alt="">Barnameh</a>
+<nav id="links"><a href="#show">Demo</a><a href="#features">Features</a><a href="#faq">FAQ</a></nav>
+<div class="tools"><button id="theme" class="icon" aria-label="Dark mode">[moon]</button><a href="#get" class="btn small">Download [download]</a><button id="menu" class="icon" aria-label="Menu" aria-expanded="false" aria-controls="links">[menu]</button></div>
+</div></header>
+<main id="home">
+<div class="sky">
+<div class="orbital" aria-hidden="true"><div></div><div></div><div></div></div>
+<section class="hero wrap">
+<div class="art watch" aria-hidden="true">CLOCK</div><div class="art date" aria-hidden="true">CALENDAR</div>
+<div class="stars" aria-hidden="true">SPARKS</div>
+<div class="intro">
+<a class="version" href="#get"><i></i> Version 1.0.0 for Windows [arrow-right]</a>
+<h1>Plan your day <span>in Persian.<svg viewBox="0 0 360 23" preserveAspectRatio="none" aria-hidden="true"><path d="M5 17Q139 -3 355 13Q161 5 54 21" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></span></h1>
+<p>Organize your work on a Jalali calendar, from the first task of the day <br class="desk"> to the last focus session. Your data stays on your PC.</p>
+<div class="actions"><a href="FILES/Barnameh-1.0.0-Setup-x64.msi" download class="btn primary">WIN Download for Windows</a><a class="btn secondary" href="#show">[play-circle] Explore the demo</a></div>
+<div class="meta">[wifi-off] Works offline <i></i> [shield-check] No account required</div>
+</div>
+</section>
+<section class="wrap demo" id="show" aria-label="Interactive demo">
+<div class="glass" id="demoFrame">
+<div class="window"><div class="demoBar"><button class="live" id="tour" aria-pressed="false">[play] Start tour</button>
+<div class="tabs">TABS</div>
+<div class="windowActions"><button class="icon" id="reset" title="Reset demo" aria-label="Reset demo">[refresh]</button><button class="icon" id="expand" title="Expand" aria-label="Expand">[expand]</button></div>
+</div>
+<div class="guide" hidden><span id="counter"></span><p aria-live="polite"></p><div><button class="icon" aria-label="Previous" id="back">[chevron-right]</button><button class="icon" aria-label="Next" id="next">[chevron-left]</button><button class="icon" aria-label="End tour" id="stop">[close]</button></div><i></i></div><div class="screen" id="screen"><iframe id="preview" title="Interactive Persian interface with sample data" sandbox="allow-scripts"></iframe></div>
+</div></div>
+<p class="demoHint">[sparkles] Try completing a task or starting the timer. The demo uses temporary sample data.</p>
+</section>
+</div>
+<section class="wrap section" id="features">
+<div class="eyebrow">[layers] Features</div><h2>From daily tasks to long-term goals</h2>
+<p class="lead">Explore each view in the Persian interface.</p>
+<div class="grid">
+<article class="feature plan"><div><h3>Schedule your week</h3><p>Start on Saturday, reserve time for each task, and identify scheduling conflicts.</p><button data-view="2">Open the calendar [arrow-right]</button></div>
+<div class="agenda" aria-hidden="true"><div>Sat<b>21</b></div><div>Sun<b>22</b></div><div>Mon<b>23</b></div><div>Tue<b>24</b></div><div>Wed<b>25</b></div>
+<span>Design</span><span>Reading</span><span>Team meeting</span><i></i></div></article>
+<article class="feature pom"><div><h3>Focus on one task</h3><p>Start a Pomodoro session with or without a task. Record additional time if you continue after the timer ends.</p><button data-view="3">Try the timer [arrow-right]</button></div>
+<div class="pomRing" aria-hidden="true"><div>[timer]<b dir="ltr">25:00</b>Focus time</div></div></article>
+<article class="feature projects"><div><h3>Organize projects by client</h3><p>Group projects into folders. Switch between lists, boards, and Gantt charts. Enable financial tracking for individual projects.</p><button data-view="1">View the board [arrow-right]</button></div>
+<div class="boardArt" aria-hidden="true"><div><i></i>In progress<b>Homepage</b></div><div><i></i>Completed<b>[check] Color palette</b></div></div></article>
+<article class="feature graph"><div><h3>Review your progress</h3><p>Compare focus time across periods and identify patterns in your daily routine.</p><button data-view="4">View insights [arrow-right]</button></div>
+<div class="graphArt" aria-hidden="true"><div>[chart-column] Focus trend<b>Last 7 days</b></div><svg viewBox="0 0 480 126" preserveAspectRatio="none"><defs><linearGradient id="wash" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#8172ff" stop-opacity=".46"/><stop offset="1" stop-color="#8172ff" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 98 C46 98 44 45 80 45 S122 77 160 77 S205 28 240 28 S290 85 320 85 S352 38 400 38 S454 10 480 10 V126 H0Z" fill="url(#wash)"/>
+<path class="line" d="M0 98 C46 98 44 45 80 45 S122 77 160 77 S205 28 240 28 S290 85 320 85 S352 38 400 38 S454 10 480 10" fill="none" stroke="#7669f4" stroke-width="4"/></svg></div></article>
+</div>
+<div class="habitStrip"><div class="habitIcon">[flame]</div><div><h3>Build consistent habits</h3><p>Track daily activity, weekly targets, and streaks.</p></div><div class="chain" aria-hidden="true">CHAIN</div><button data-view="8">View habits [arrow-right]</button></div>
+</section>
+<section class="wrap section faq" id="faq"><div><div class="eyebrow">[sparkles] Getting started</div><h2>Frequently asked questions</h2></div>
+<div class="questions">
+<details open><summary>Does Barnameh work offline? [plus]</summary><p>Yes. Tasks, sessions, and reports are stored locally on one Windows PC. No account is required.</p></details>
+<details><summary>Which download should I choose? [plus]</summary><p>The MSI adds a Start menu entry. For the portable edition, extract the ZIP and run Barnameh.exe. Both editions use the same local data for your Windows account.</p></details>
+<details><summary>How do I back up my data? [plus]</summary><p>Open Local Storage to create or restore a backup. You can also enable daily or weekly backups.</p></details>
+<details><summary>What does the demo include? [plus]</summary><p>The demo uses sample data that resets when you reload the page. Persistent storage, notifications, sound, desktop widgets, and global shortcuts require the Windows application.</p></details>
+<details><summary>What are the system requirements? [plus]</summary><p>Barnameh targets 64-bit Windows 11 with WebView2 Runtime and .NET Framework 4.8. The binaries are unsigned.</p></details>
+</div></section>
+<section class="wrap end" id="get"><div class="endInner"><img src="LOGO" alt="" width="76" height="76"><h2>Get Barnameh</h2><p>Version 1.0.0 for Windows x64</p>
+<div class="actions"><a class="btn primary" href="FILES/Barnameh-1.0.0-Setup-x64.msi" download>WIN Windows installer</a><a class="btn secondary" href="FILES/Barnameh-1.0.0-win-x64.zip" download>[download] Portable ZIP</a></div></div></section>
+</main>
+<footer class="wrap"><a class="brand" href="#home"><img src="LOGO" width="34" height="34" alt="">Barnameh</a><span>Open source · <a href="https://github.com/mobinvahedi/Barnameh">Barnameh on GitHub</a></span><a class="icon" href="#home" aria-label="Back to top">[arrow-up]</a></footer>
+<div id="toast" role="status"></div>
+<script id="data" type="application/octet-stream">DEMOAPP</script>
+<script>CODE</script>
+</body></html>

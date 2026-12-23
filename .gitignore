@@ -1,0 +1,8 @@
+node_modules/
+.qa/
+release/
+Planner.html
+*.sqlite3*
+*.log
+.env*
+*.pfx

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+<defs>
+<linearGradient id="rim" x1="0" x2=".8" y1="0" y2="1"><stop stop-color="#f4f1ff"/><stop offset=".25" stop-color="#b1afff"/><stop offset=".72" stop-color="#6866ea"/><stop offset="1" stop-color="#38339d"/></linearGradient>
+<linearGradient id="bezel" x1=".2" x2=".8" y1="0" y2="1"><stop stop-color="#e6e5ff"/><stop offset=".35" stop-color="#a8a4ff"/><stop offset="1" stop-color="#645bdf"/></linearGradient>
+<linearGradient id="face" x1=".15" x2=".65" y1="0" y2="1"><stop stop-color="#dfdeff"/><stop offset=".33" stop-color="#fff"/><stop offset="1" stop-color="#f7f6ff"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#5a51cd"/><stop offset=".27" stop-color="#b6adff"/><stop offset=".57" stop-color="#8f84ff"/><stop offset="1" stop-color="#4233a4"/></linearGradient>
+<filter id="hand"><feDropShadow dx="-1" dy="4" stdDeviation="3" flood-color="#444099" flood-opacity=".28"/></filter>
+</defs>
+<g transform="rotate(-16 120 120)">
+<path d="M108 43V26H139V44" fill="url(#edge)"/><rect x="94" y="12" width="57" height="22" rx="8" fill="url(#edge)"/><rect x="96" y="12" width="52" height="4" rx="2" fill="#e1dcff"/>
+<g transform="rotate(42 122 131)"><rect x="109" y="17" width="27" height="32" rx="7" fill="url(#edge)"/></g>
+<rect x="16" y="36" width="204" height="190" rx="93" fill="url(#rim)"/>
+<circle cx="128" cy="128" r="95" fill="url(#bezel)" stroke="url(#rim)" stroke-width="2"/>
+<circle cx="128" cy="128" r="79" fill="url(#face)" stroke="#7066da" stroke-width="3"/>
+<circle cx="128" cy="129" r="78" stroke="#fff" stroke-width="2"/>
+<g stroke="#9e9bd7" stroke-width="4" stroke-linecap="round">MARKS</g>
+<path d="M128 128V84M128 128L162 147" stroke="#443a9e" stroke-width="10" stroke-linecap="round" filter="url(#hand)"/>
+<path d="M128 129V84M128 129L162 147" stroke="#6456db" stroke-width="6" stroke-linecap="round"/>
+<g class="second"><path d="M128 140V76" stroke="#ff9364" stroke-width="3" stroke-linecap="round"/></g>
+<circle cx="128" cy="128" r="9" fill="#ff8956" filter="url(#hand)"/><circle cx="126" cy="125" r="4" fill="#ffc48f"/>
+</g></svg>

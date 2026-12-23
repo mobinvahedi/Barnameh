@@ -1,0 +1,6 @@
+button.deleteLink{color:var(--red);background:var(--bg);border-color:color-mix(in srgb,var(--red) 28%,var(--line))}
+button.deleteLink:hover{background:color-mix(in srgb,var(--red) 8%,var(--bg))}
+.history>div:first-child{min-width:0;overflow-wrap:anywhere;flex:1}
+.history>button{flex-shrink:0}
+.editor footer{flex-wrap:wrap}
+

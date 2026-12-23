@@ -1,0 +1,27 @@
+{
+  "name": "barnameh",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node catalog/build.mjs && node catalog/build.mjs --desktop",
+    "test": "node scripts/test.mjs",
+    "release": "pwsh -NoProfile -File scripts/release.ps1"
+  },
+  "dependencies": {
+    "@fontsource-variable/vazirmatn": "5.3.1",
+    "@kashi-ui/css": "2.35.2",
+    "@kashi-ui/icons": "2.35.2",
+    "@kashi-ui/persian": "2.35.2",
+    "@kashi-ui/react": "2.35.2",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.2",
+    "playwright-core": "1.57.0"
+  },
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "Mobinvahedi",
+  "repository": "github:mobinvahedi/Barnameh"
+}

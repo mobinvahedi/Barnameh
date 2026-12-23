@@ -1,0 +1,29 @@
+.smartParts,.hubTabs,.bulkBox,.hubRow,.alertHub,.smartParts button{display:flex;align-items:center;gap:10px}
+.smartParts,.hubTabs,.bulkBox{flex-wrap:wrap}
+.smartParts{margin:8px 0 15px}
+.smartParts button,.hubTabs button{color:var(--muted);padding:8px 13px;font-size:13px;font-weight:550;min-height:38px}
+.hubTabs{gap:4px;padding-bottom:15px;margin-bottom:24px;border-bottom:1px solid var(--line)}
+.smartParts button,.hubTabs button[aria-pressed=true]{background:var(--tint);color:var(--ac)}
+.smartParts button{gap:6px;min-height:32px;padding:5px 10px}
+.hubRow>.task,.templateName{flex:1;min-width:0}
+.templateName{padding:18px 8px;text-align:right;font-weight:600;overflow-wrap:anywhere}
+.hubRow>input{width:18px;height:18px;accent-color:var(--solid)}
+.bulkBox,.importantToday{padding:16px;background:var(--sub);border-radius:14px;margin:16px 0}
+.bulkBox{align-items:flex-end;gap:16px}
+.bulkBox select{width:auto;--select-height:36px}
+.bulkBox .calCheck{min-height:38px}
+.importantToday h3{color:var(--ac);font-size:14px}
+.importantToday .task:last-child{border:0}
+.task .dayStar{opacity:.55}
+.task .pickedStar,.task .dayStar:hover{color:var(--orange);opacity:1}
+.pickedStar svg{fill:currentColor}
+.alertHub{position:relative;color:var(--muted);padding:9px}
+.alertHub i{position:absolute;background:var(--red);border-radius:50%;width:7px;height:7px;top:6px;right:6px;box-shadow:0 0 0 2px var(--bg)}
+.leadChoices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:16px 0 4px}
+.noticeItem{display:grid;gap:6px;overflow-wrap:anywhere;padding-block:12px;border-top:1px solid var(--line)}
+.noticeItem>button{text-align:start;font-weight:650}
+.moreTask>.dayField,.moreTask>.calDays,.moreTask>label{margin-top:16px}
+.hubRow .task .name{min-width:0}
+.hubRow .task .name small{flex-wrap:wrap}
+@media(max-width:850px){.hubRow .task{gap:6px}.hubRow .task .addSub{display:none}.hubRow .k-btn{padding-inline:10px}}
+

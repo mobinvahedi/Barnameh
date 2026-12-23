@@ -1,0 +1,59 @@
+.analytics{--past:color-mix(in srgb,var(--muted) 40%,var(--bg));display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+.analytics .title{margin-bottom:0}
+.analytics .title select{width:156px}
+.analytics small,.reportHelp,.reportNote,.plotLegend{font-size:12px;color:var(--muted)}
+.reportControls,.reportControls label,.plotLegend,.legendKey,.reportNote,.heatKey,.splitRow,.statTile span{display:flex;align-items:center;gap:9px}
+.reportControls,.plotLegend,.reportNote{flex-wrap:wrap;gap:14px}
+.reportControls select{width:190px}
+.reportControls label{margin-inline-start:auto;font-size:13px;cursor:pointer}
+.reportControls input{accent-color:var(--ac);width:17px;height:17px}
+.statGrid,.reportPair{display:grid;gap:18px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.reportPair{grid-template-columns:minmax(0,2fr) minmax(270px,1fr)}
+.statTile{display:grid;text-align:start;gap:8px;padding:18px 20px;border:1px solid var(--line);border-radius:16px}
+.statTile:first-child{background:var(--tint);border-color:var(--soft)}
+.statTile span{font-size:13px}
+.statTile svg,.reportNote button{color:var(--ac)}
+.statTile strong{font-size:clamp(17px,1.48vw,25px)}
+.statTile:hover{border-color:var(--ac)}
+.legendKey i{width:10px;height:10px;border-radius:4px}
+.heatScroll,.plotScroll{overflow-x:auto;scrollbar-width:thin}
+.reportPlot{display:flex;height:165px;margin:18px 18px 38px;border-bottom:1px solid var(--line);background:repeating-linear-gradient(to top,transparent 0 calc(25% - 1px),var(--line) calc(25% - 1px) 25%)}
+.reportPlot button{position:relative;display:flex;align-items:end;justify-content:center;gap:3px;flex:1}
+.reportPlot i{background:var(--ac);border-radius:5px 5px 0 0;width:33%;max-width:28px}
+.reportPlot i+i{background:var(--past)}
+.reportPlot small{position:absolute;top:calc(100% + 9px);white-space:nowrap;font-size:11px}
+.reportNote,.splitRow{justify-content:space-between;margin-top:12px}
+.goalCircle{--arc:0%;background:conic-gradient(var(--ac) var(--arc),var(--hover) 0);margin:22px auto 18px;width:158px;aspect-ratio:1;border-radius:50%;padding:13px}
+.goalCircle span,.goalCaption{display:grid;place-content:center;text-align:center;gap:4px}
+.goalCircle span{height:100%;border-radius:50%;background:var(--bg);color:var(--muted);font-size:12px}
+.goalCircle strong{font-size:26px;color:var(--text)}
+.heatGrid{display:grid;grid-template-columns:66px repeat(24,minmax(0,1fr));min-width:715px;gap:5px;text-align:center;align-items:center;padding:5px}
+.heatGrid small:nth-child(25n + 1){text-align:start}
+.heatGrid button,.heatGrid i,.heatKey i{background:color-mix(in srgb,var(--ac) var(--heat,0%),var(--hover));height:25px;border-radius:5px}
+.heatGrid button:hover{outline:2px solid var(--ac)}
+.heatKey{gap:4px}
+.heatKey i{width:15px;height:15px}
+.reportRank{display:grid;width:100%;grid-template-columns:minmax(0,1fr) auto;gap:9px;padding:12px 4px;text-align:start}
+.reportRank span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.reportRank i{grid-column:1/-1;background:var(--hover);height:7px;border-radius:6px;display:block}
+.reportRank i i{background:var(--ac)}
+.splitCircle{width:132px}
+.splitRow{width:100%;padding:4px;font-size:13px}
+.reportHelp{line-height:2.1}
+.reportHelp summary{cursor:pointer;font-size:14px;color:var(--text)}
+.reportDetails>div{display:grid;grid-template-columns:1fr auto;gap:7px;padding:16px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.reportDetails small{grid-column:1;color:var(--muted)}
+.reportDetails bdi{grid-column:2;grid-row:1/3;align-self:center;color:var(--ac)}
+@media(max-width:1150px){.statGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.reportPair{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.analytics .title,.reportControls{flex-wrap:wrap}.reportControls label{margin-inline-start:0}.statTile{padding:14px}.statGrid{gap:10px}}
+.axisWrap{display:grid;grid-template-columns:42px minmax(0,1fr);margin-top:12px}
+.axisLabels{display:flex;flex-direction:column;justify-content:space-between;height:165px;margin-top:18px;position:relative;font-size:11px;color:var(--muted)}
+.axisLabels span{line-height:0}
+.axisLabels small{position:absolute;bottom:calc(100% + 6px);font-size:10px}
+.goalCaption{width:100%;padding:4px}
+.goalCaption span{color:var(--ac);font-size:12px}
+.dailyStats button{display:grid;grid-template-columns:1fr auto;width:100%;text-align:start;gap:5px;padding:14px 6px}
+.dailyStats i{grid-column:1/-1;background:var(--hover);height:6px;border-radius:4px;display:block}
+.dailyStats i i{background:var(--ac)}
+.dailyStats button span:last-of-type{color:var(--ac);text-align:end}
+.dailyStats small{color:var(--muted)}

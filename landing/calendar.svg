@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none"><defs>
+<linearGradient id="paper" x2=".25" y2="1"><stop stop-color="#dfdcff"/><stop offset=".4" stop-color="#fff"/><stop offset="1" stop-color="#f2f1ff"/></linearGradient>
+<linearGradient id="head" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#b7adff"/><stop offset=".5" stop-color="#8475ff"/><stop offset="1" stop-color="#5241db"/></linearGradient>
+<linearGradient id="side" x1=".3" y1="0" x2=".6" y2="1"><stop stop-color="#aba0ff"/><stop offset=".36" stop-color="#6156e0"/><stop offset=".38" stop-color="#d1cdff"/><stop offset=".87" stop-color="#b7b2fc"/><stop offset="1" stop-color="#817ce4"/></linearGradient>
+<linearGradient id="ring"><stop stop-color="#e58838"/><stop offset=".32" stop-color="#ffce72"/><stop offset=".56" stop-color="#fff1bc"/><stop offset="1" stop-color="#ff9e4c"/></linearGradient>
+<filter id="lift"><feDropShadow dx="1" dy="4" stdDeviation="4" flood-color="#29157b" flood-opacity=".28"/></filter>
+<linearGradient id="mint" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#b5f9e3"/><stop offset=".55" stop-color="#4fceaf"/><stop offset="1" stop-color="#159c88"/></linearGradient>
+</defs>
+<g transform="rotate(13 120 120) skewX(-4)">
+<rect x="39" y="42" width="188" height="177" rx="26" fill="url(#side)"/>
+<rect x="30" y="35" width="186" height="177" rx="25" fill="url(#paper)" stroke="#d1ceff" stroke-width="2"/>
+<path d="M30 90V61Q30 35 56 35H190Q216 35 216 61V90Z" fill="url(#head)"/>
+<path d="M31 85V61Q31 36 56 36H190Q215 36 215 61" stroke="#fff" stroke-opacity=".5" stroke-width="3"/>
+<g filter="url(#lift)">RINGS</g>
+CELLS
+</g>
+<g transform="rotate(9 180 173)" filter="url(#lift)"><circle cx="182" cy="178" r="46" fill="#118d79"/><circle cx="179" cy="173" r="46" fill="url(#mint)" stroke="#91ecd1" stroke-width="2"/><path d="M157 175l15 14 29-34" stroke="white" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

@@ -1,0 +1,63 @@
+/* Shared rhythm and focus states for the desktop shell */
+:root{--surface-radius:16px;--control-radius:10px;--gutter:clamp(16px,1.55vw,24px)}
+body{font-variant-numeric:tabular-nums}
+main article{min-width:0}
+main .box,.statGrid .statTile,.habitSummary,.sectionList,.nextBox{border-radius:var(--surface-radius)}
+.title{align-items:center;row-gap:16px;flex-wrap:wrap}
+.title h1{line-height:1.55;text-wrap:pretty}
+.title p{line-height:1.85;overflow-wrap:anywhere}
+.title .tools,.box>header .tools,dialog footer{gap:9px;max-width:100%;flex-wrap:wrap}
+.box>header,.box>header h3,.tools,.flag,.rowplay,.iconbtn,.when,.tick,.bar .sync,button.k-btn,.title .tools{align-items:center}
+.tools .iconbtn,.bar .iconbtn,dialog>section>header .iconbtn,.bar .alertHub{min-width:34px;min-height:34px;justify-content:center;flex:none}
+button.iconbtn,button.rowplay,.k-btn,.k-segmented,button.field,.quick,.finder{border-radius:var(--control-radius)}
+.iconbtn .ico,.rowplay .ico,.tools .ico,.task .ico,.foot .ico,nav .ico,.calFlex .ico{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;line-height:0}
+.ico svg{display:block}
+nav button[aria-current=page]{box-shadow:inset -3px 0 var(--ac)}
+nav button,.foot button,.shortcuts button{gap:11px}
+nav button em,.bar .sync,.when bdi,.statTile strong{white-space:nowrap}
+.task .name,.card,.quadName,.templateName,.journalRows span,.noticeItem button{min-width:0;overflow-wrap:anywhere}
+.task .name strong,.card b,.quadName{line-height:1.85;unicode-bidi:plaintext}
+.task .name small{line-height:1.8;row-gap:5px}
+.task .name small:empty{display:none}
+.task .when:empty{display:none}
+.task .when,.task .flag{flex-shrink:0}
+.task .tick,.quadRow .tick{position:relative}
+.task .tick:after,.quadRow .tick:after{content:'';position:absolute;inset:-6px}
+.card small,.habitName small,.journalRows small,.sectionList summary small{line-height:1.8}
+input,textarea,button,select{font-family:inherit}
+input[type=time],input[type=number]{font-variant-numeric:tabular-nums}
+dialog>section>header h2{overflow-wrap:anywhere;line-height:1.7}
+dialog>section>header{gap:14px}
+button:focus-visible,summary:focus-visible,[tabindex="0"]:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+main .analytics,.habitDesk,.studioGrid{gap:var(--gutter)}
+.loadRows,.journalRows button.loadRows{display:flex;align-items:center;justify-content:center;text-align:center;padding:11px 8px;color:var(--ac);width:100%;font-size:13px;border:1px dashed var(--soft);border-radius:11px;margin:12px 0;background:var(--tint)}
+.levelChip{color:var(--ac);background:var(--tint);padding:4px 12px;border-radius:20px;font-size:12px}
+.badgeCase .xpPanel{display:grid;grid-template-columns:1fr auto;gap:12px;margin:22px 0 0;padding:20px;border-radius:14px;background:linear-gradient(115deg,var(--sub),var(--tint));align-items:center}
+.xpPanel strong{font-size:17px}
+.xpPanel span{font-size:13px;color:var(--muted)}
+.xpPanel i{display:block;border-radius:9px;height:9px;grid-column:1/-1;background:var(--soft)}
+.xpPanel i i{background:var(--ac)}
+.badgeCase>div section{align-content:center;min-height:96px}
+.badgeCase .earned{border:1px solid color-mix(in srgb,var(--badge) 15%,transparent)}
+.personalReport{display:grid;gap:20px;grid-template-columns:minmax(0,1fr);line-height:1.9}
+.personalReport .k-segmented{justify-self:center}
+.personalReport small,.reviewGrid small{color:var(--muted);font-size:12px}
+.reviewDates,.personalReport section>div{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.reviewDates b{font-size:13px}
+.reviewHero,.reviewGrid>div{background:var(--sub);padding:16px;border:1px solid var(--line);border-radius:14px}
+.reviewHero{background:linear-gradient(130deg,var(--bg),var(--tint));border-color:var(--soft);padding:20px}
+.reviewHero strong{font-size:25px;display:block;margin-top:3px}
+.reviewHero p,.personalReport p{margin:0}
+.reviewBars{display:flex;align-items:end;gap:4px;height:70px;margin:16px 0 10px}
+.reviewBars i{flex:1;background:var(--ac);border-radius:5px 5px 2px 2px}
+.reviewGrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.reviewGrid>div{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:center}
+.reviewGrid .ico{color:var(--ac)}
+.reviewGrid b{font-size:19px}
+.reviewGrid small{grid-column:1/-1}
+.personalReport section>div{padding:10px 0;border-bottom:1px solid var(--line)}
+.personalReport section b{flex-shrink:0}
+.personalReport section span{overflow-wrap:anywhere}
+@media(max-width:1050px){.title .tools{gap:7px}.task{column-gap:8px}.task .when{min-width:0}.analytics .title select{max-width:140px}}
+@media(max-width:820px){.title h1{font-size:23px}.task .name strong{font-size:14px}.week button span{font-size:12px}.analytics .title .tools{flex-wrap:wrap}.reportControls label{margin-inline-start:0}}
+@media(prefers-reduced-motion:reduce){*,*::after,*::before{transition-duration:0s!important;animation-duration:0s!important;scroll-behavior:auto!important}}

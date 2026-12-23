@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict'
+import {analyze,interval,move,total,groups} from '../catalog/analytics.js'
+const today='2026-03-21'
+for(const n of [2,3,4,5])assert.equal(interval(today,n).from,today)
+assert.equal(interval('2026-03-27',3).from,today)
+assert.equal(interval('2026-03-30',4).from,today)
+assert.equal(interval('2026-03-20',5).count,365)
+const bounds=interval(today,6,['2026-03-20',today])
+assert.equal(bounds.previous,'2026-03-18')
+const sessions=[0,0,1,2].map((type,i)=>({type,project:type?0:undefined,secs:1500,total:1500,day:today,sessionId:+new Date(today+'T10:00')+i}))
+const result=(logs,type=0,project='')=>analyze(logs,[{status:3,p:0,completedAt:+new Date('2026-03-22T01:15')},{status:3,p:0}],bounds,type,project,'04:00',100)
+const {current:c,heat}=result(sessions)
+assert.equal(c.secs,6000);assert.equal(c.pomos,4);assert.equal(c.progress,50)
+assert.equal(c.reached,1);assert.equal(c.active,1)
+assert.equal(c.finished.length,1);assert.equal(heat.get(10).secs,6000)
+assert.equal(result(sessions,0,'0').current.secs,3000)
+assert.equal(result(sessions,3).current.secs,1500)
+assert.equal(total(groups(sessions,r=>r.type)),6000)
+const mixed=result([...sessions,{day:today,secs:80,total:50,manual:true},{day:today,watch:true,secs:1600,total:1500},{day:today,secs:300,total:1500},{day:bounds.before,secs:60},{day:move(bounds.previous,-1),secs:80}])
+assert.equal(mixed.current.pomos,4);assert.equal(mixed.current.secs,7980)
+assert.equal(mixed.past.secs,60);assert.equal(mixed.heat.size,1)
+console.log('PASS Nowruz, Saturday, boundaries, targets, comparison, four-session example, no double counting')
