@@ -3,7 +3,7 @@ const preview=$('#preview'),screenBox=$('#screen'),wide=()=>document.body.classL
 const reduced=matchMedia('(prefers-reduced-motion:reduce)')
 const isSmall=()=>matchMedia('(max-width:600px)').matches
 let timer,resetUntil=0,mode=false,active=0
-function notice(s){clearTimeout(timer);$('#toast').textContent=s;timer=setTimeout(()=>$('#toast').textContent='',3500)}
+function notice(s){clearTimeout(timer);$('#toast').dataset.key=s;$('#toast').textContent=t(s);timer=setTimeout(()=>$('#toast').textContent='',3500)}
 function tell(msg){preview.contentWindow.postMessage({planner:true,...msg},'*')}
 function sendTab(n){tell({tab:n})}
 function paintTabs(n){active=n;all('.tabs button').forEach(el=>el.setAttribute('aria-pressed',+el.dataset.tab===n))}
@@ -11,7 +11,7 @@ function size(){
  const width=screenBox.clientWidth
  if(!width)return
  const desktop=wide()?Math.max(506,width):(width>=780?width:1160)
- const k=wide()?width/desktop:width/desktop
+ const k=width/desktop
  const height=wide()?screenBox.clientHeight:Math.round(Math.min(800,Math.max(740,desktop*.69))*k)
  if(!wide())screenBox.style.height=height+'px'
  else screenBox.style.height=''
@@ -23,7 +23,7 @@ function enlarge(on){
  document.body.classList.toggle('wide',on)
  const btn=$('#expand')
  btn.innerHTML=on?'[close]':'[expand]'
- btn.title=on?'Exit full screen':'Expand';btn.setAttribute('aria-label',btn.title)
+ label(btn,on?'exit':'expand')
  document.querySelectorAll('header,.hero,.demoHint,#features,#faq,#get,footer,.skip').forEach(el=>el.inert=on)
  size();btn.focus({preventScroll:true})
 
@@ -37,21 +37,21 @@ window.addEventListener('message',e=>{
  if(e.source!==preview.contentWindow||!e.data?.demo)return
  if(e.data.ready)tell({dark:mode})
  if(e.data.interact&&tourPlaying)playTour(false)
- if(e.data.limited)notice('This feature requires the Windows application.')
+ if(e.data.limited)notice('limited')
  if(e.data.page>=0)paintTabs(e.data.page)
  if(e.data.exit&&wide())enlarge(false)
 })
 $('#theme').onclick=()=>{
  mode=!mode;document.documentElement.classList.toggle('dark',mode)
  $('#theme').innerHTML=mode?'[sun]':'[moon]'
- $('#theme').setAttribute('aria-label',mode?'Light mode':'Dark mode')
+ label($('#theme'),mode?'light':'dark')
  tell({dark:mode})
 }
 $('#expand').onclick=()=>enlarge(!wide())
 screenBox.onclick=()=>{if(isSmall()&&!wide())enlarge(true)}
 $('#reset').onclick=()=>{
- if(Date.now()>resetUntil){resetUntil=Date.now()+3500;notice('Select Reset again to discard demo changes.');return}
- resetUntil=0;mount();notice('Demo reset.')
+ if(Date.now()>resetUntil){resetUntil=Date.now()+3500;notice('confirm');return}
+ resetUntil=0;mount();notice('done')
 }
 all('[data-tab]').forEach(el=>el.onclick=()=>{endTour();sendTab(+el.dataset.tab)})
 all('[data-view]').forEach(el=>el.onclick=()=>{endTour();sendTab(+el.dataset.view);$('#show').scrollIntoView()})
@@ -59,29 +59,48 @@ function menu(v){$('#links').classList.toggle('open',v);$('#menu').setAttribute(
 $('#menu').onclick=()=>menu(!$('#links').classList.contains('open'))
 document.addEventListener('click',e=>{if(!e.composedPath().includes($("#menu"))&&$('#links').classList.contains('open'))menu(false)})
 window.addEventListener('keydown',e=>{if(e.key==='Escape'){menu(false);if(wide())enlarge(false)}})
-window.addEventListener('scroll',()=>$('header').classList.toggle('scrolled',window.scrollY>5),{passive:true})
-if(!reduced.matches&&matchMedia('(pointer:fine)').matches){
- const tilt=(x,y)=>all('.art').forEach((el,i)=>{const a=i?1:-1;el.style.setProperty('--dx',a*x*15+'px');el.style.setProperty('--dy',a*y*12+'px')})
- $('.hero').onpointermove=e=>tilt(e.clientX/innerWidth-.5,e.clientY/innerHeight-.4)
- $('.hero').onpointerleave=()=>tilt(0,0)
-}
-if('IntersectionObserver' in window){
- const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('entered');io.unobserve(e.target)}}),{threshold:.1})
- all('.feature,.habitStrip,.faq,.end').forEach(el=>{el.classList.add('reveal');io.observe(el)})
-}
 new ResizeObserver(size).observe(screenBox)
-const tourSlides=[
- [0,'Start a focus session directly from a task in Today.'],
- [1,'Drag a card between columns to update its status.'],
- [2,'The week begins on Saturday. Select a time slot to reserve it.'],
- [3,'Use the Pomodoro timer or stopwatch with or without a task.'],
- [4,'Compare focus time with the previous period and review weekly results.'],
- [8,'Set daily targets and select a habit to review its calendar.']
-]
+const tourSlides=[0,1,2,3,4,8]
+let lang='en'
+const t=key=>copy[key][lang==='fa'?1:0]
+function label(el,key){
+ el.dataset.label=key
+ el.setAttribute('aria-label',t(key))
+ if(el.matches('button,iframe,a'))el.title=t(key)
+}
+function renderTour(){
+ $('#tour').innerHTML=(tourPlaying?'[pause] ':'[play] ')+t(tourPlaying?'pause':$('.guide').hidden?'start':'resume')
+ $('.guide p').textContent=t('tour'+tourSlides[tourIndex])
+ const num=new Intl.NumberFormat(lang)
+ $('#counter').textContent=num.format(tourIndex+1)+' '+t('of')+' '+num.format(tourSlides.length)
+}
+function language(next,remember=false){
+ lang=next==='fa'?'fa':'en'
+ const fa=lang==='fa'
+ document.documentElement.lang=lang
+ document.documentElement.dir=fa?'rtl':'ltr'
+ document.title=t('title')
+ $('meta[name=description]').content=t('description')
+ all('[data-copy]').forEach(el=>el.textContent=t(el.dataset.copy))
+ all('[data-label]').forEach(el=>label(el,el.dataset.label))
+ const switcher=$('#language')
+ switcher.lang=fa?'en':'fa'
+ switcher.querySelector('span').textContent=fa?'English':'فارسی'
+ switcher.setAttribute('aria-label',fa?'Switch to English':'تغییر زبان به فارسی')
+ renderTour()
+ if(remember){
+   try{localStorage.setItem('barnameh.language',lang)}catch{}
+   const url=new URL(location.href)
+   url.searchParams.set('lang',lang)
+   try{history.replaceState(null,'',url)}catch{}
+   if($('#toast').textContent)notice($('#toast').dataset.key)
+ }
+}
+$('#language').onclick=()=>language(lang==='fa'?'en':'fa',true)
 let tourIndex=0,tourPlaying=false,tourTimer
 function playTour(on){
  tourPlaying=on;clearTimeout(tourTimer)
- $('#tour').innerHTML=on?'[pause] Pause tour':$('.guide').hidden?'[play] Start tour':'[play] Resume tour'
+ renderTour()
  $('#tour').setAttribute('aria-pressed',String(on))
  $('.guide i').getAnimations().forEach(a=>a.cancel())
  if(!on)return
@@ -91,10 +110,8 @@ function playTour(on){
 function endTour(){$('.guide').hidden=true;playTour(false);size()}
 function tourAt(i,play){
  tourIndex=(i+tourSlides.length)%tourSlides.length
- const [tab,caption]=tourSlides[tourIndex]
+ const tab=tourSlides[tourIndex]
  $('.guide').hidden=false
- $('.guide p').textContent=caption
- $('#counter').textContent=(tourIndex+1).toLocaleString('en-US')+' of 6'
  sendTab(tab);playTour(play);size()
 }
 $('#tour').onclick=()=>{
@@ -107,6 +124,9 @@ $('#stop').onclick=endTour
 $('#next').onclick=()=>tourAt(tourIndex+1,false)
 $('#back').onclick=()=>tourAt(tourIndex-1,false)
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&tourPlaying)playTour(false)})
+let initial=new URLSearchParams(location.search).get('lang')
+if(!initial)try{initial=localStorage.getItem('barnameh.language')}catch{}
+language(initial||navigator.language.split('-')[0])
 size();mount()
 
 

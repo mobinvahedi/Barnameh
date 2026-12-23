@@ -1,0 +1,334 @@
+{
+  "title": [
+    "Barnameh · Persian planner for Windows",
+    "برنامه‌ریز | برنامه‌ریز فارسی برای ویندوز"
+  ],
+  "description": [
+    "Plan tasks and projects on a Jalali calendar, time focus sessions, and track habits in a Persian desktop application. Your data stays on your PC.",
+    "با برنامه‌ریز، کارها و پروژه‌ها را در تقویم شمسی زمان‌بندی کنید، زمان تمرکز را بسنجید و عادت‌ها را پیگیری کنید. اطلاعات روی رایانهٔ شما ذخیره می‌شود."
+  ],
+  "brand": [
+    "Barnameh",
+    "برنامه‌ریز"
+  ],
+  "skip": [
+    "Skip to the interactive demo",
+    "رفتن به دموی تعاملی"
+  ],
+  "demo": [
+    "Demo",
+    "دمو"
+  ],
+  "features": [
+    "Features",
+    "امکانات"
+  ],
+  "faq": [
+    "FAQ",
+    "پرسش‌های متداول"
+  ],
+  "download": [
+    "Download",
+    "دانلود"
+  ],
+  "menu": [
+    "Menu",
+    "فهرست"
+  ],
+  "dark": [
+    "Dark mode",
+    "حالت تاریک"
+  ],
+  "light": [
+    "Light mode",
+    "حالت روشن"
+  ],
+  "github": [
+    "Source code",
+    "کد منبع"
+  ],
+  "version": [
+    "Version 1.0.0",
+    "نسخهٔ ۱.۰.۰"
+  ],
+  "release": [
+    "Release notes",
+    "تغییرات نسخه"
+  ],
+  "headline": [
+    "A Persian planner for",
+    "برنامه‌ریزی فارسی برای"
+  ],
+  "windows": [
+    "Windows",
+    "ویندوز"
+  ],
+  "intro": [
+    "Schedule your week on a Jalali calendar, manage projects, and track focus time. Barnameh keeps your work on your PC.",
+    "هفته‌تان را در تقویم شمسی برنامه‌ریزی کنید، پروژه‌ها را مدیریت کنید و زمان تمرکزتان را بسنجید. اطلاعات شما روی رایانه‌تان می‌ماند."
+  ],
+  "get": [
+    "Download for Windows",
+    "دانلود برای ویندوز"
+  ],
+  "try": [
+    "Explore the demo",
+    "مشاهدهٔ دمو"
+  ],
+  "offline": [
+    "Works offline",
+    "بدون نیاز به اینترنت"
+  ],
+  "account": [
+    "No account required",
+    "بدون نیاز به حساب کاربری"
+  ],
+  "open": [
+    "Open source",
+    "متن‌باز"
+  ],
+  "interactive": [
+    "Interactive demo",
+    "دموی تعاملی"
+  ],
+  "preview": [
+    "Persian application with sample data",
+    "محیط فارسی برنامه با داده‌های نمونه"
+  ],
+  "hint": [
+    "The application interface is in Persian. Changes to the sample data last only until you reset or reload this page.",
+    "رابط برنامه فارسی است. تغییرات داده‌های نمونه فقط تا زمان بازنشانی دمو یا بارگذاری دوبارهٔ صفحه باقی می‌ماند."
+  ],
+  "start": [
+    "Start tour",
+    "شروع معرفی"
+  ],
+  "pause": [
+    "Pause tour",
+    "مکث"
+  ],
+  "resume": [
+    "Resume tour",
+    "ادامهٔ معرفی"
+  ],
+  "back": [
+    "Previous view",
+    "نمای قبلی"
+  ],
+  "next": [
+    "Next view",
+    "نمای بعدی"
+  ],
+  "stop": [
+    "End tour",
+    "پایان معرفی"
+  ],
+  "reset": [
+    "Reset demo",
+    "بازنشانی دمو"
+  ],
+  "expand": [
+    "Expand",
+    "تمام‌صفحه"
+  ],
+  "exit": [
+    "Exit full screen",
+    "خروج از تمام‌صفحه"
+  ],
+  "limited": [
+    "This feature requires the Windows application.",
+    "این قابلیت در نسخهٔ ویندوز در دسترس است."
+  ],
+  "confirm": [
+    "Select Reset again to discard demo changes.",
+    "برای حذف تغییرات دمو، دوباره بازنشانی را انتخاب کنید."
+  ],
+  "done": [
+    "Demo reset.",
+    "دمو بازنشانی شد."
+  ],
+  "of": [
+    "of",
+    "از"
+  ],
+  "tab0": [
+    "Today",
+    "امروز"
+  ],
+  "tab1": [
+    "Projects",
+    "پروژه‌ها"
+  ],
+  "tab2": [
+    "Calendar",
+    "تقویم"
+  ],
+  "tab3": [
+    "Focus",
+    "تمرکز"
+  ],
+  "tab4": [
+    "Insights",
+    "گزارش‌ها"
+  ],
+  "tab8": [
+    "Habits",
+    "عادت‌ها"
+  ],
+  "tour0": [
+    "Start a focus session directly from a task in Today.",
+    "در صفحهٔ امروز، از کنار هر کار یک جلسهٔ تمرکز شروع کنید."
+  ],
+  "tour1": [
+    "Move a card between columns to change its status.",
+    "برای تغییر وضعیت کار، کارت آن را بین ستون‌ها جابه‌جا کنید."
+  ],
+  "tour2": [
+    "The week starts on Saturday. Select a time slot to reserve it.",
+    "هفته از شنبه شروع می‌شود. برای رزرو زمان، بازهٔ موردنظر را انتخاب کنید."
+  ],
+  "tour3": [
+    "Use the Pomodoro timer or stopwatch with or without a task.",
+    "تایمر پومودورو یا کرنومتر را با انتخاب کار یا به‌صورت مستقل اجرا کنید."
+  ],
+  "tour4": [
+    "Compare focus time across periods and review your weekly report.",
+    "زمان تمرکز را در بازه‌های مختلف مقایسه کنید و گزارش هفتگی خود را ببینید."
+  ],
+  "tour8": [
+    "Set a daily target and select a habit to review its calendar.",
+    "هدف روزانه تعیین کنید و با انتخاب هر عادت، تقویم آن را ببینید."
+  ],
+  "workflow": [
+    "Planning and review",
+    "برنامه‌ریزی و ارزیابی"
+  ],
+  "overview": [
+    "From daily tasks to long-term goals",
+    "از کارهای روزانه تا اهداف بلندمدت"
+  ],
+  "feature0": [
+    "Daily planning",
+    "برنامهٔ روزانه"
+  ],
+  "body0": [
+    "Review overdue work alongside today’s schedule. Keep tasks without a date in the inbox until you decide when to start.",
+    "کارهای عقب‌افتاده را کنار برنامهٔ امروز بررسی کنید. کارهای بدون تاریخ تا زمان تصمیم‌گیری در صندوق ورودی می‌مانند."
+  ],
+  "feature1": [
+    "Project management",
+    "مدیریت پروژه"
+  ],
+  "body1": [
+    "Group projects by client, switch between lists, boards, and Gantt charts, and enable financial tracking per project.",
+    "پروژه‌های هر مشتری را پوشه‌بندی کنید. بین فهرست، برد و نمودار گانت جابه‌جا شوید و امور مالی را برای هر پروژه جداگانه فعال کنید."
+  ],
+  "feature2": [
+    "Jalali calendar",
+    "تقویم شمسی"
+  ],
+  "body2": [
+    "Plan a Saturday-first week, reserve blocks of time, and spot overlaps. Display Gregorian dates alongside Jalali dates.",
+    "هفته را از شنبه شروع کنید، برای هر کار زمان کنار بگذارید و تداخل‌ها را ببینید. تاریخ میلادی را هم می‌توانید کنار تاریخ شمسی نمایش دهید."
+  ],
+  "feature3": [
+    "Focus sessions",
+    "جلسات تمرکز"
+  ],
+  "body3": [
+    "Start a Pomodoro or stopwatch independently or from a task. Include extra time when you work past the timer.",
+    "پومودورو یا کرنومتر را مستقل یا برای یک کار شروع کنید. اگر بعد از زنگ ادامه دادید، زمان اضافه را در همان جلسه ثبت کنید."
+  ],
+  "feature4": [
+    "Productivity reports",
+    "گزارش‌های بهره‌وری"
+  ],
+  "body4": [
+    "Compare focus time between periods and see how your work is distributed across projects.",
+    "زمان تمرکز را در بازه‌های مختلف مقایسه کنید و سهم هر پروژه را از زمان کاری خود ببینید."
+  ],
+  "feature8": [
+    "Habits and goals",
+    "عادت‌ها و اهداف"
+  ],
+  "body8": [
+    "Record daily progress, set weekly targets, and review consistency on a calendar for each habit.",
+    "پیشرفت روزانه را ثبت کنید، هدف هفتگی تعیین کنید و استمرار هر عادت را در تقویم آن ببینید."
+  ],
+  "view": [
+    "Open in demo",
+    "نمایش در دمو"
+  ],
+  "questions": [
+    "Frequently asked questions",
+    "پرسش‌های متداول"
+  ],
+  "q1": [
+    "Does Barnameh work offline?",
+    "آیا برنامه‌ریز بدون اینترنت کار می‌کند؟"
+  ],
+  "a1": [
+    "Yes. Tasks, sessions, and reports are stored locally under your Windows account. No sign-in or cloud service is required.",
+    "بله. کارها، جلسات تمرکز و گزارش‌ها در حساب ویندوز شما ذخیره می‌شوند. نیازی به ورود به حساب آنلاین یا سرویس ابری ندارید."
+  ],
+  "q2": [
+    "Which download should I choose?",
+    "کدام نسخه را دانلود کنم؟"
+  ],
+  "a2": [
+    "The MSI installer adds a Start menu entry. For the portable edition, extract the ZIP and run Barnameh.exe. Both editions use the same local profile.",
+    "نسخهٔ نصبی MSI برنامه را به منوی شروع ویندوز اضافه می‌کند. برای نسخهٔ قابل حمل، فایل ZIP را استخراج و Barnameh.exe را اجرا کنید. هر دو نسخه از اطلاعات محلی یکسانی استفاده می‌کنند."
+  ],
+  "q3": [
+    "How do I back up my data?",
+    "چگونه پشتیبان بگیرم؟"
+  ],
+  "a3": [
+    "Open Local Storage in the top bar to create or restore a backup. Daily and weekly backups are also available. Keep a separate copy of linked files.",
+    "از گزینهٔ «ذخیرهٔ محلی» در نوار بالا برای ساخت یا بازیابی پشتیبان استفاده کنید. پشتیبان‌گیری روزانه و هفتگی هم در دسترس است. از فایل‌های پیوست جداگانه نسخه بگیرید."
+  ],
+  "q4": [
+    "Which features are available in the demo?",
+    "دمو چه تفاوتی با نسخهٔ ویندوز دارد؟"
+  ],
+  "a4": [
+    "The demo uses temporary sample records. Persistent storage, native notifications, sound, desktop widgets, and global shortcuts require the Windows application.",
+    "دمو از داده‌های نمونه و موقت استفاده می‌کند. ذخیرهٔ دائمی، اعلان‌های ویندوز، صدا، ویجت‌های دسکتاپ و میان‌برهای سراسری در نسخهٔ ویندوز در دسترس‌اند."
+  ],
+  "q5": [
+    "What are the system requirements?",
+    "چه سیستمی برای اجرا لازم است؟"
+  ],
+  "a5": [
+    "Barnameh targets 64-bit Windows 11 with WebView2 Runtime and .NET Framework 4.8. The installer and executable are unsigned.",
+    "برنامه‌ریز برای ویندوز ۱۱ نسخهٔ ۶۴ بیتی با WebView2 Runtime و دات‌نت فریم‌ورک ۴٫۸ طراحی شده است. نصب‌کننده و فایل اجرایی امضای دیجیتال ناشر ندارند."
+  ],
+  "install": [
+    "Download Barnameh",
+    "دانلود برنامه‌ریز"
+  ],
+  "msi": [
+    "Windows installer",
+    "نسخهٔ نصبی ویندوز"
+  ],
+  "zip": [
+    "Portable ZIP",
+    "نسخهٔ قابل حمل"
+  ],
+  "requirements": [
+    "Windows 11 x64 · Persian interface",
+    "ویندوز ۱۱ نسخهٔ ۶۴ بیتی · رابط فارسی"
+  ],
+  "checksums": [
+    "SHA-256 checksums",
+    "کدهای صحت‌سنجی SHA-256"
+  ],
+  "top": [
+    "Back to top",
+    "بازگشت به بالا"
+  ],
+  "license": [
+    "MIT license",
+    "مجوز MIT"
+  ]
+}
